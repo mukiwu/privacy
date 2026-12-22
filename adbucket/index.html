@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>廣告存錢筒 AdBucket 隱私權政策 Privacy Policy</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <nav><a href="#zh">中文</a><a href="#en">English</a><a href="support/">AdBucket</a><a href="terms/">服務條款 Terms</a></nav>
+
+    <section id="zh" lang="zh-Hant">
+      <h1>廣告存錢筒 AdBucket 隱私權政策</h1>
+      <p class="note">生效日期 2026-12-22</p>
+      <p>本政策說明 iOS App 廣告存錢筒 AdBucket（以下稱本 App）如何處理您的資料</p>
+
+      <h2>本 App 做什麼</h2>
+      <p>本 App 讓開發者用自己的 App Store Connect 金鑰與 Google 帳號，在 iPhone 上直接讀取 App 銷售額、AdMob 與 AdSense 的收益報表，換算成新台幣後記成可存入金額，再由使用者自行把金額存進各個夢想的存錢筒</p>
+
+      <h2>我們不蒐集您的資料</h2>
+      <p>本 App 沒有開發者自己的伺服器，不需要註冊帳號，也不含廣告、分析、當機回報或追蹤工具</p>
+      <ul>
+        <li>開發者無法取得您在本 App 裡的任何資料，包括收益金額、夢想、存入與取出紀錄、金鑰與 Google 授權</li>
+        <li>本 App 不出售、不出租，也不轉交任何資料給第三方</li>
+      </ul>
+
+      <h2>資料存放在哪裡</h2>
+      <p>所有資料只存在您的 iPhone 上</p>
+      <ul>
+        <li>夢想、存入、取出、收益紀錄、匯率與每日同步結果，存放在本 App 的裝置資料庫，不使用 iCloud 同步</li>
+        <li>App Store Connect 的私鑰、Key ID、Issuer ID、Vendor Number，以及 Google 授權取得的 token，存放在 iOS Keychain，僅於裝置解鎖時可讀取，且不會移轉到其他裝置</li>
+        <li>iPhone 的裝置備份可能包含本 App 的資料庫；Keychain 項目只能還原到同一台裝置</li>
+      </ul>
+
+      <h2>本 App 會連線的服務</h2>
+      <p>本 App 只直接連線下列服務，連線一律使用 HTTPS，請求由您的 iPhone 發出，不經過開發者的伺服器</p>
+      <ul>
+        <li>Apple App Store Connect API（api.appstoreconnect.apple.com）：讀取 App 銷售日報；傳送以您的金鑰簽署的 JWT、Vendor Number 與報表日期</li>
+        <li>Google 帳號登入（accounts.google.com）：授權本 App 讀取報表；登入畫面由系統處理，本 App 看不到您的 Google 密碼</li>
+        <li>Google OAuth（oauth2.googleapis.com）：換取、更新與撤銷 token</li>
+        <li>AdMob API（admob.googleapis.com）：查詢可讀取的收益帳號，並讀取 App 廣告收益報表</li>
+        <li>AdSense Management API（adsense.googleapis.com）：查詢可讀取的收益帳號，並讀取網站廣告收益報表</li>
+        <li>Frankfurter 匯率服務（api.frankfurter.dev）：查詢收益日期當天的匯率；只傳送幣別與日期，不含任何帳號或收益資料</li>
+      </ul>
+      <p>Apple 與 Google 依各自的隱私權政策處理您對其服務發出的請求</p>
+
+      <h2>Google 使用者資料</h2>
+      <p>本 App 向 Google 要求的權限只有下列兩項，且依來源分次請求：開啟 AdMob 才請求第一項，開啟 AdSense 才請求第二項</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/admob.readonly</code>：唯讀存取 AdMob 帳號與報表</li>
+        <li><code>https://www.googleapis.com/auth/adsense.readonly</code>：唯讀存取 AdSense 帳號與報表</li>
+      </ul>
+      <p>本 App 如何使用這些資料</p>
+      <ul>
+        <li>讀取的內容：收益帳號的發布商 ID 與時區，以及每天、每個 App 或網站的預估收益與幣別</li>
+        <li>用途：只用來在本 App 的首頁與明細顯示收益、換算新台幣，以及計算可存入金額</li>
+        <li>存放：收益紀錄存在您的 iPhone，token 存在 iOS Keychain，皆不離開您的裝置</li>
+        <li>分享：不轉交給任何人，也不用於廣告、信用評估或任何與上述用途無關的目的；開發者與其他人都無法閱讀這些資料</li>
+      </ul>
+      <p>本 App 使用與轉移從 Google API 取得的資訊，將遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>，包括其中的 Limited Use 要求</p>
+
+      <h2>移除資料與撤銷授權</h2>
+      <ul>
+        <li>在本 App 的設定頁移除 App Store Connect 金鑰，會停止同步並刪除 Keychain 裡的金鑰</li>
+        <li>在設定頁關閉 AdMob 或 AdSense，會停止同步並刪除該來源的 token；兩個 Google 來源都關閉時，本 App 會向 Google 撤銷授權，當下無法連線時會在 App 下次回到前景時重試</li>
+        <li>若 AdMob 與 AdSense 使用不同的 Google 帳號，可以到 <a href="https://myaccount.google.com/connections">Google 帳戶的第三方應用程式和服務</a>移除本 App 的存取權</li>
+        <li>移除或關閉來源不會刪除已入帳的收益與存入紀錄，因為這些收益可能已經存進夢想</li>
+        <li>刪除本 App 會一併刪除裝置資料庫；iOS 在刪除 App 後可能保留 Keychain 項目，建議刪除 App 前先在設定頁移除所有來源</li>
+      </ul>
+
+      <h2>範例模式</h2>
+      <p>範例模式使用固定的範例收益與夢想，資料只放在記憶體，離開範例模式即捨棄，不寫入您的正式資料，也不向 Apple、Google 或匯率服務抓取收益與匯率</p>
+
+      <h2>兒童</h2>
+      <p>本 App 的對象是有 App Store Connect、AdMob 或 AdSense 帳號的開發者，不是以兒童為對象設計</p>
+
+      <h2>政策變更</h2>
+      <p>本政策如有變更，將更新此頁面並修改生效日期；若變更涉及 Google 使用者資料的使用方式，會在使用新方式前於 App 內請您重新同意</p>
+
+      <h2>聯絡方式</h2>
+      <p>對本政策有任何問題，請寄信至 <a href="mailto:mukispace@gmail.com">mukispace@gmail.com</a></p>
+    </section>
+
+    <section id="en" lang="en">
+      <h1>AdBucket Privacy Policy</h1>
+      <p class="note">Effective date: 2026-12-22</p>
+      <p>This policy explains how the iOS app AdBucket (廣告存錢筒) handles your data.</p>
+
+      <h2>What the app does</h2>
+      <p>AdBucket lets developers use their own App Store Connect key and Google account to read their App Store sales, AdMob and AdSense revenue reports directly on their iPhone. The app converts the revenue to New Taiwan Dollars and records it as an amount you can save, and you choose how much to put into the piggy bank of each goal.</p>
+
+      <h2>We do not collect your data</h2>
+      <p>AdBucket has no server of its own and needs no account. It contains no ads, analytics, crash reporting or tracking.</p>
+      <ul>
+        <li>The developer cannot access any of your data in the app, including revenue, goals, deposits, withdrawals, keys and Google authorization.</li>
+        <li>The app does not sell, rent or transfer any data to third parties.</li>
+      </ul>
+
+      <h2>Where your data is stored</h2>
+      <p>All data stays on your iPhone.</p>
+      <ul>
+        <li>Goals, deposits, withdrawals, revenue records, exchange rates and daily sync results are stored in the app's on-device database and are not synced through iCloud.</li>
+        <li>The App Store Connect private key, Key ID, Issuer ID and Vendor Number, and the tokens obtained from Google authorization, are stored in the iOS Keychain. They are readable only while the device is unlocked and never move to another device.</li>
+        <li>An iPhone backup may include the app's database. Keychain items can only be restored to the same device.</li>
+      </ul>
+
+      <h2>Services the app connects to</h2>
+      <p>The app connects only to the following services. Every request uses HTTPS and goes directly from your iPhone, never through a developer server.</p>
+      <ul>
+        <li>Apple App Store Connect API (api.appstoreconnect.apple.com): reads daily sales reports. Sends a JWT signed with your key, your Vendor Number and the report date.</li>
+        <li>Google sign-in (accounts.google.com): authorizes the app to read reports. The system handles the sign-in screen, so the app never sees your Google password.</li>
+        <li>Google OAuth (oauth2.googleapis.com): exchanges, refreshes and revokes tokens.</li>
+        <li>AdMob API (admob.googleapis.com): lists the revenue accounts you can read and reads app ad revenue reports.</li>
+        <li>AdSense Management API (adsense.googleapis.com): lists the revenue accounts you can read and reads website ad revenue reports.</li>
+        <li>Frankfurter exchange rate service (api.frankfurter.dev): looks up the exchange rate for each revenue date. Sends only currencies and dates, with no account or revenue data.</li>
+      </ul>
+      <p>Apple and Google handle the requests you send to their services under their own privacy policies.</p>
+
+      <h2>Google user data</h2>
+      <p>The app requests only the two Google permissions below, and only when you turn on the matching source: the first when you turn on AdMob, the second when you turn on AdSense.</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/admob.readonly</code>: read-only access to your AdMob accounts and reports</li>
+        <li><code>https://www.googleapis.com/auth/adsense.readonly</code>: read-only access to your AdSense accounts and reports</li>
+      </ul>
+      <p>How the app uses this data:</p>
+      <ul>
+        <li>What it reads: the publisher ID and time zone of your revenue accounts, and the estimated earnings and currency for each day and each app or site.</li>
+        <li>Why: only to show your revenue on the home screen and details, convert it to New Taiwan Dollars, and calculate the amount you can save.</li>
+        <li>Where it is stored: revenue records stay on your iPhone and tokens stay in the iOS Keychain. Neither leaves your device.</li>
+        <li>Sharing: the data is never transferred to anyone, and never used for advertising, credit decisions or any purpose other than the above. Neither the developer nor anyone else can read it.</li>
+      </ul>
+      <p>AdBucket's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>Removing data and revoking access</h2>
+      <ul>
+        <li>Removing the App Store Connect key in Settings stops syncing and deletes the key from the Keychain.</li>
+        <li>Turning off AdMob or AdSense in Settings stops syncing and deletes that source's token. When both Google sources are off, the app revokes its access with Google, and retries the next time the app comes to the foreground if the device is offline.</li>
+        <li>If AdMob and AdSense use different Google accounts, you can remove the app's access in <a href="https://myaccount.google.com/connections">your Google Account's third-party apps and services</a>.</li>
+        <li>Removing or turning off a source does not delete revenue already recorded or your deposits, because that revenue may already be saved into your goals.</li>
+        <li>Deleting the app deletes its database. iOS may keep Keychain items after the app is deleted, so we recommend removing all sources in Settings before deleting the app.</li>
+      </ul>
+
+      <h2>Sample mode</h2>
+      <p>Sample mode uses fixed sample revenue and goals kept only in memory. They are discarded when you leave sample mode, never written to your real data, and no revenue or exchange rates are fetched from Apple, Google or the exchange rate service.</p>
+
+      <h2>Children</h2>
+      <p>AdBucket is designed for developers who have App Store Connect, AdMob or AdSense accounts, and is not directed to children.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes, we will update this page and its effective date. If a change affects how Google user data is used, the app will ask for your consent again before using it in the new way.</p>
+
+      <h2>Contact</h2>
+      <p>For questions about this policy, email <a href="mailto:mukispace@gmail.com">mukispace@gmail.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

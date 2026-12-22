@@ -13,3 +13,7 @@ App Store Connect 的隱私權政策網址與支援網址，統一使用這個�
 - 色彩獵人 ColorHunter
   - 隱私權政策：https://mukiwu.github.io/privacy/colorhunter/
   - 支援：https://mukiwu.github.io/privacy/colorhunter/support/
+- 廣告存錢筒 AdBucket
+  - 隱私權政策：https://mukiwu.github.io/privacy/adbucket/
+  - 支援，也是 Google OAuth 品牌頁面填的首頁：https://mukiwu.github.io/privacy/adbucket/support/
+  - 服務條款：https://mukiwu.github.io/privacy/adbucket/terms/

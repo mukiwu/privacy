@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="application-name" content="AdBucket">
+  <meta name="description" content="廣告存錢筒 AdBucket 把 App Store、AdMob、AdSense 的收益換成新台幣，再存進每個夢想的存錢筒；資料只存在你的 iPhone">
+  <meta property="og:site_name" content="AdBucket">
+  <meta property="og:title" content="廣告存錢筒 AdBucket">
+  <title>廣告存錢筒 AdBucket</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <main>
+    <nav><a href="#zh">中文</a><a href="#en">English</a><a href="../">隱私權政策 Privacy</a><a href="../terms/">服務條款 Terms</a></nav>
+
+    <section id="zh" lang="zh-Hant">
+      <img src="../icon.png" alt="AdBucket 圖示" width="72" height="72" style="border-radius:16px">
+      <h1>廣告存錢筒 AdBucket</h1>
+      <p>廣告存錢筒 AdBucket 是給個人開發者的 iOS App，把 App Store 的銷售額、AdMob 與 AdSense 的廣告收益換算成新台幣，再由你親手存進每個夢想的存錢筒</p>
+
+      <h2>主要功能</h2>
+      <ul>
+        <li>自動取得收益：以你自己的 App Store Connect Team key 讀取銷售日報，以 Google 帳號唯讀授權讀取 AdMob 與 AdSense 報表，每天同步一次</li>
+        <li>換算新台幣：每筆收益依收益日期當天的匯率換算後固定</li>
+        <li>夢想與存錢筒：為每個夢想設定目標金額與存錢筒造型，把收益存進去，硬幣會落進存錢筒</li>
+        <li>取錢與進度：記錄為夢想花掉的錢，並依最近 30 天的存入速度預估達成日期</li>
+        <li>範例模式：還沒設定金鑰時，可以先用範例資料試用</li>
+      </ul>
+
+      <h2>隱私</h2>
+      <p>本 App 沒有開發者自己的伺服器，資料只存在你的 iPhone，金鑰與 Google 授權存在 iOS Keychain；向 Google 要求的權限只有 AdMob 與 AdSense 的唯讀權限，詳見<a href="../">隱私權政策</a>與<a href="../terms/">服務條款</a></p>
+
+      <h2>需要準備什麼</h2>
+      <p>讀取 App Store 銷售額需要 App Store Connect 的 Team key，由帳號的 Admin 建立，建議指派 Finance 角色；另需 Key ID、Issuer ID 與 Vendor Number。讀取廣告收益需要 AdMob 或 AdSense 帳號，並以 Google 帳號授權</p>
+      <h2>為什麼今天的 App Store 收益是 0</h2>
+      <p>Apple 的銷售日報約在隔天太平洋時間上午 8 點後公布，本 App 會在之後的每日同步補上</p>
+      <h2>如何移除授權</h2>
+      <p>在設定頁移除 App Store Connect 金鑰，或關閉 AdMob 與 AdSense；已入帳的收益與存入紀錄會保留</p>
+
+      <h2>聯絡方式</h2>
+      <p>如有問題或建議，請寄信至 <a href="mailto:mukispace@gmail.com">mukispace@gmail.com</a>，並附上裝置型號、iOS 版本與問題發生的畫面</p>
+    </section>
+
+    <section id="en" lang="en">
+      <h1>AdBucket</h1>
+      <p>AdBucket (廣告存錢筒) is an iOS app for indie developers. It converts your App Store sales and your AdMob and AdSense ad revenue into New Taiwan Dollars, and lets you save that revenue into a piggy bank for each of your goals. The app interface is in Traditional Chinese.</p>
+
+      <h2>Features</h2>
+      <ul>
+        <li>Automatic revenue: reads daily sales reports with your own App Store Connect team key, and reads AdMob and AdSense reports with read-only Google authorization, once a day.</li>
+        <li>Converted to TWD: each revenue entry is converted at the exchange rate of its own date, and the converted amount is fixed.</li>
+        <li>Goals and piggy banks: set a target and a piggy bank style for each goal, then save revenue into it and watch the coins drop in.</li>
+        <li>Withdrawals and progress: record money spent on a goal, and see an estimated completion date based on the last 30 days of deposits.</li>
+        <li>Sample mode: try the app with sample data before setting up any keys.</li>
+      </ul>
+
+      <h2>Privacy</h2>
+      <p>AdBucket has no server of its own. Your data stays on your iPhone, and keys and Google authorization are stored in the iOS Keychain. The only Google permissions the app requests are read-only access to AdMob and AdSense. See the <a href="../#en">Privacy Policy</a> and <a href="../terms/#en">Terms of Service</a>.</p>
+
+      <h2>What do I need?</h2>
+      <p>To read App Store sales, you need an App Store Connect team key created by an Admin, ideally with the Finance role, plus the Key ID, Issuer ID and Vendor Number. To read ad revenue, you need an AdMob or AdSense account and authorize it with your Google account.</p>
+      <h2>Why is today's App Store revenue zero?</h2>
+      <p>Apple publishes daily sales reports after 8 AM Pacific Time on the following day. The app fills them in on a later daily sync.</p>
+      <h2>How do I remove access?</h2>
+      <p>In Settings, remove the App Store Connect key or turn off AdMob and AdSense. Revenue already recorded and your deposits are kept.</p>
+
+      <h2>Contact</h2>
+      <p>For questions or feedback, email <a href="mailto:mukispace@gmail.com">mukispace@gmail.com</a> and include your device model, iOS version, and the screen where the issue occurred.</p>
+    </section>
+  </main>
+</body>
+</html>
